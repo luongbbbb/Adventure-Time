@@ -56,8 +56,8 @@ MonoBehaviour:
   result: 0
   statsUI: {fileID: 878369176525672144}
   healthText: {fileID: 0}
-  damage: 1
-  weaponRange: 0.95
+  damage: 2
+  weaponRange: 1.2
   knockbackForce: 20
   knockbackTime: 0.15
   stunTime: 1
@@ -342,7 +342,7 @@ MonoBehaviour:
   - {fileID: 8578448521633746655}
   - {fileID: 1288746745775913633}
   pointsText: {fileID: 6040823190642981592}
-  availablePoints: 30
+  availablePoints: 1
 --- !u!114 &7478190084508080557
 MonoBehaviour:
   m_ObjectHideFlags: 0

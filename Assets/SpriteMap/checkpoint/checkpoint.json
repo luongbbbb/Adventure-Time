@@ -1,0 +1,28 @@
+{
+  "canvas": [
+    48,
+    48
+  ],
+  "pivot": [
+    24,
+    38
+  ],
+  "fps": 12,
+  "states": {
+    "inactive": {
+      "row": 0,
+      "frames": 1,
+      "loop": false
+    },
+    "activate": {
+      "row": 1,
+      "frames": 10,
+      "loop": false
+    },
+    "active": {
+      "row": 2,
+      "frames": 8,
+      "loop": true
+    }
+  }
+}

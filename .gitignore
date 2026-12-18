@@ -102,8 +102,15 @@ InitTestScene*.unity*
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
 
-# UI Toolkit auto generated files
-/UIElementsSchema/
-
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Local build output, Plastic SCM metadata & personal/report files
+/Run/
+/.plastic/
+CV_Unity_Game_Developer.html
+BAO_CAO_DO_AN_*
+build_full_report.py
+generate_report_script.py
+AGENTS.md
+

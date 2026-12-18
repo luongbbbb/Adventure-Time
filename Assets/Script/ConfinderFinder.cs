@@ -1,15 +1,12 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using Cinemachine;
 using UnityEngine.SceneManagement;
+
 public class Confinder : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
+    private void Start()
     {
-        CinemachineConfiner2D confiner = GetComponent<CinemachineConfiner2D>();
-        confiner.m_BoundingShape2D = GameObject.FindWithTag("Confinder").GetComponent<PolygonCollider2D>();
+        RefreshConfiner();
     }
 
     private void OnEnable()
@@ -24,7 +21,24 @@ public class Confinder : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        RefreshConfiner();
+    }
+
+    public void RefreshConfiner()
+    {
         CinemachineConfiner2D confiner = GetComponent<CinemachineConfiner2D>();
-        confiner.m_BoundingShape2D = GameObject.FindWithTag("Confinder").GetComponent<PolygonCollider2D>();
+        if (confiner == null) return;
+
+        GameObject confObj = GameObject.FindWithTag("Confinder");
+        if (confObj != null && confObj.TryGetComponent<PolygonCollider2D>(out var poly))
+        {
+            confiner.m_BoundingShape2D = poly;
+            confiner.InvalidateCache(); // Bắt buộc xóa cache cũ của Cinemachine khi sang map mới
+        }
+        else
+        {
+            confiner.m_BoundingShape2D = null;
+            confiner.InvalidateCache();
+        }
     }
 }

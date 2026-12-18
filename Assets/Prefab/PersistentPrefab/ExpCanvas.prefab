@@ -394,7 +394,7 @@ MonoBehaviour:
   level: 0
   currentExp: 0
   expToLevel: 10
-  expGrowthMultiplier: 1.2
+  expGrowthMultiplier: 1.22
   expSlider: {fileID: 4767936709730852679}
   currentLevelText: {fileID: 6596370538569983408}
 --- !u!1 &8701846829727165983

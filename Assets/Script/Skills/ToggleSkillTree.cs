@@ -19,15 +19,17 @@ public class ToggleSkillTree : MonoBehaviour
                 Time.timeScale = 1;
                 statsCanvas.alpha = 0;
                 statsCanvas.blocksRaycasts = false;
+                statsCanvas.interactable = false;
                 skillTreeOpen = false;
 
-                animator.Play("SkillPanelUI");
+                if (animator != null) animator.Play("SkillPanelUI");
             }
             else
             {
                 Time.timeScale = 0;
                 statsCanvas.alpha = 1;
                 statsCanvas.blocksRaycasts = true;
+                statsCanvas.interactable = true;
                 skillTreeOpen = true;
             }
         }

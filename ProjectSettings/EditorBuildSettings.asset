@@ -14,4 +14,16 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Rpg1.unity
     guid: c3e7053319eacc9459d77a2b6f5872c4
+  - enabled: 1
+    path: Assets/Scenes/IceKingdom.unity
+    guid: c3151fdb2c0f3254cb41556b9d3b415f
+  - enabled: 1
+    path: Assets/Scenes/IceTower_Floor1.unity
+    guid: 98a6622bd70a8644eb66bee6c93c9c1a
+  - enabled: 1
+    path: Assets/Scenes/IceTower_Floor2.unity
+    guid: 1b15eaaa5c59a0c45acabe1ad5b36232
+  - enabled: 1
+    path: Assets/Scenes/IceTower_Floor3.unity
+    guid: c2e608aea180b9e4db6fcb71492beebc
   m_configObjects: {}
